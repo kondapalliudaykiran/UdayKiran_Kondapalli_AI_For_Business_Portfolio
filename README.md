@@ -8,5 +8,10 @@ During this course, I developed skills in Python programming, data preprocessing
 
 As a Business Intelligence Analyst, I plan to apply these skills to improve data quality, automate repetitive tasks, identify meaningful patterns, and support business decision-making. These projects have prepared me to approach real-world machine learning problems more systematically, from preparing the data to evaluating and interpreting the results. I also learned the importance of validating model outputs and using human judgment before making decisions.<br>
 
+## AI Statement<br>
+
+Throughout these projects, I used Generative AI as a learning and coding assistant. It helped me understand machine learning concepts, resolve syntax and runtime errors, improve code, create visualizations, and interpret model evaluation results. I also used AI to clarify technical concepts and organize my written explanations. I reviewed the suggested code, executed it in my notebooks, and checked the results to improve my understanding of each project.<br>
+
+## Projects completed in this course:<br>
 
 

@@ -1,5 +1,5 @@
 # Applied AI Solutions for Business and Technology<br>
-**Uday Kiran Kondapalli<br>
+**Uday Kiran Kondapalli**<br>
 
 ## Reflection <br>
 Throughout this course, I gained a better understanding of machine learning concepts and how they can be applied to real-world problems. Each project helped me explore different techniques, including classification, support vector machines, decision trees, dimensionality reduction, artificial neural networks, and natural language processing. These hands-on assignments helped me connect theoretical concepts with practical implementation.<br>

@@ -22,4 +22,11 @@ Throughout these projects, I used Generative AI as a learning and coding assista
 - Project 6 Chapter 10: Artificial Neural Networks<br>
 - Project 7 Chapter 16: Natural Language Processing<br>
 
+## Link to the Project Notebooks:<br>
+
+[Link to Project on Google](https://drive.google.com/drive/folders/1tlpBG8EcaLF11MpWvzTf3SP-f17Sl9R8)<br>
+
+
+
+
 
